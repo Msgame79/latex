@@ -19,10 +19,10 @@
 値域が通常と異なる関数
 \begin{equation*}
     \left\{
-        \begin{gathered}
-            \arctan(x) : \mathbb{R}\mapsto[0,\pi)\\
-            \atantwo(y,x) : \mathbb{R}^2\setminus\{(0,0)\}\mapsto[0,2\pi)
-        \end{gathered}
+        \begin{aligned}
+            \arctan(x) &: \mathbb{R}\mapsto[0,\pi)\\
+            \atantwo(y,x) &: \mathbb{R}^2\setminus\{(0,0)\}\mapsto[0,2\pi)
+        \end{aligned}
     \right.
 \end{equation*}
 \section{2次元直交座標}
@@ -47,10 +47,15 @@
 \]
 により\[\bm{r}(y_1(t),\dots,y_n(t))=\displaystyle\sum_{k=1}^{n}x_k(y_1(t),\dots,y_n(t))\bm{e}_{x_k}\]として表現可能な場合、各変数方向の基底ベクトルは
 \begin{align*}
-    \bm{e}_{y_k}(y_1(t),\dots,y_n(t))&=\frac{\pdif{y_k}\bm{r}(y_1(t),\dots,y_n(t))}{\left|\pdif{y_k}\bm{r}(y_1(t),\dots,y_n(t))\right|}\\
-    &=\frac{\pdif{y_k}\bm{r}(y_1(t),\dots,y_n(t))}{\sqrt{\displaystyle\sum_{i=1}^{n}\pdif{y_k}{x_i}^2(y_1(t),\dots,y_n(t))}}
+    \bm{e}_{y_k}(y_1(t),\dots,y_n(t))&=\frac{\displaystyle\pdv{\bm{r}(y_1(t),\dots,y_n(t))}{y_k(t)}}{\left|\displaystyle\pdv{\bm{r}(y_1(t),\dots,y_n(t))}{y_k(t)}\right|}\\
+    &=\frac{\displaystyle\pdv{\bm{r}(y_1(t),\dots,y_n(t))}{y_k(t)}}{\sqrt{\displaystyle\sum_{i=1}^{n}\pdv{{x_i}^2(y_1(t),\dots,y_n(t))}{y_k(t)}}}
 \end{align*}
-で表される。
+で表される。\par
+全微分
+\begin{align*}
+    \odif{x_k}(y_1(t),\dots,y_n(t))&=\sum_{i=1}^{n}\pdv{x_k(y_1(t),\dots,y_n(t))}{y_i(t)}\odif{y_i(t)}\\
+    \odif{\bm{r}}(y_1(t),\dots,y_n(t))&=\sum_{i=1}^{n}\pdv{\bm{r}(y_1(t),\dots,y_n(t))}{y_i(t)}\odif{y_i(t)}
+\end{align*}
 \section{2次元極座標}
 基本の変換
 \begin{gather*}
@@ -103,6 +108,7 @@
     &=\left(\odv[2]{r(t)}{t}-r(t)\left(\odv{\theta(t)}{t}\right)^2\right)\bm{e}_r(r(t),\theta(t))\\
     &+\left(2\odv{r(t)}{t}\odv{\theta(t)}{t}+r(t)\odv[2]{\theta(t)}{t}\right)\bm{e}_{\theta}(r(t),\theta(t))
 \end{align*}
+全微分
 \section{3次元直交座標}
 \begin{gather*}
     \left\{

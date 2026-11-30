@@ -209,7 +209,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/lm/lmmi6.tfm
 INPUT C:/Users/Msgames79/.texlive2026/texmf-var/luatex-cache/generic/fonts/otl/newcmmath-bold.luc
 INPUT C:/Users/Msgames79/.texlive2026/texmf-var/luatexja/extra_newcmmath-bold.luc
 INPUT c:/texlive/2026/texmf-dist/tex/latex/derivative/derivative.sty
-INPUT c:/texlive/2026/texmf-dist/tex/latex/fixdif/fixdif.sty
 INPUT ./main.aux
 OUTPUT main.aux
 OUTPUT main.pdf

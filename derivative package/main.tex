@@ -1,0 +1,59 @@
+\documentclass[12pt]{jlreq}
+\pagestyle{empty}
+\usepackage{mathtools,derivative,xspace,tabularray}
+\usepackage[warnings-off={mathtools-colon, mathtools-overbracket}]{unicode-math}
+\usepackage[fira]{fontsetup}
+\renewcommand\thesubsection{\arabic{section}.\arabic{subsection}}
+\renewcommand\thesection{\arabic{section}.}
+\newcommand{\parr}{\par\hspace*{-1\zw}}
+\SetTblrInner{rowsep=0pt}
+\setmonofont{Noto Sans Mono Medium}
+\begin{document}
+\section{derivativeパッケージの表記法}
+\begin{longtblr}[]{
+    colspec={|c|c|},rowhead=1
+}
+\hline
+コマンド & 出力 \\ \hline
+\texttt{\backslash odif\{\{\}\}} & \(\displaystyle \odif{{}}\) \\
+\texttt{\backslash odif\{x\}} & \(\displaystyle \odif{x}\) \\
+\texttt{\backslash odif\{x,y\}} & \(\displaystyle \odif{x,y}\) \\
+\texttt{\backslash odv\{\}\{x\}} & \(\displaystyle \odv{}{x}\) \\
+\texttt{\backslash odv\{f\}\{x\}} & \(\displaystyle \odv{f}{x}\) \\
+\texttt{\backslash odv*\{f\}\{x\}} & \(\displaystyle \odv*{f}{x}\) \\
+\texttt{\backslash odv[n]\{f\}\{x\}} & \(\displaystyle \odv[n]{f}{x}\) \\
+\texttt{\backslash odv*[n]\{f\}\{x\}} & \(\displaystyle \odv*[n]{f}{x}\) \\
+\texttt{\backslash pdif\{\{\}\}} & \(\displaystyle \pdif{{}}\) \\
+\texttt{\backslash pdif\{x\}} & \(\displaystyle \pdif{x}\) \\
+\texttt{\backslash pdif\{x,y\}} & \(\displaystyle \pdif{x,y}\) \\
+\texttt{\backslash pdv\{\}\{x\}} & \(\displaystyle \pdv{}{x}\) \\
+\texttt{\backslash pdv\{f\}\{x\}} & \(\displaystyle \pdv{f}{x}\) \\
+\texttt{\backslash pdv*\{f\}\{x\}} & \(\displaystyle \pdv*{f}{x}\) \\
+\texttt{\backslash pdv\{f\}\{x,y\}} & \(\displaystyle \pdv{f}{x,y}\) \\
+\texttt{\backslash pdv*\{f\}\{x,y\}} & \(\displaystyle \pdv*{f}{x,y}\) \\
+\texttt{\backslash adif\{\{\}\}} & \(\displaystyle \adif{{}}\) \\
+\texttt{\backslash adif\{x\}} & \(\displaystyle \adif{x}\) \\
+\texttt{\backslash adif\{x,y\}} & \(\displaystyle \adif{x,y}\) \\
+\texttt{\backslash adv\{\}\{x\}} & \(\displaystyle \adv{}{x}\) \\
+\texttt{\backslash adv\{f\}\{x\}} & \(\displaystyle \adv{f}{x}\) \\
+\texttt{\backslash adv*\{f\}\{x\}} & \(\displaystyle \adv*{f}{x}\) \\
+\hline
+\end{longtblr}
+\section{例}
+\texttt{\backslash odv\{y\}\{x\} = \backslash lim\_\{\backslash adif\{x\}\backslash to 0\}\backslash adv\{y\}\{x\} = \backslash lim\_\{\backslash adif\{x\}\backslash to 0\}\backslash frac\{f(x+\backslash adif\{x\}) - f(x)\}\{\backslash adif\{x\}\}}
+\[
+\odv{y}{x} = \lim_{\adif{x}\to 0}\adv{y}{x} = \lim_{\adif{x}\to 0}\frac{f(x+\adif{x}) - f(x)}{\adif{x}}
+\]
+\texttt{\backslash sin x\backslash odif\{x\} = -\backslash cos x + C}
+\[
+\int \sin x\odif{x} = -\cos x + C
+\]
+\texttt{\backslash odif\{z\} = \backslash pdv\{z\}\{x\}\backslash odif\{x\} + \backslash pdv\{z\}\{y\}\backslash odif\{y\}}
+\[
+\odif{z} = \pdv{z}{x}\odif{x} + \pdv{z}{y}\odif{y}
+\]
+\texttt{\backslash iint\_D f(x,y)\backslash odif\{x,y\} = \backslash iint\_\{\backslash tilde\{D\}\} f(r,\backslash theta) \backslash cdot r\backslash odif\{r,\backslash theta\}}
+\[
+\iint_D f(x,y)\odif{x,y} = \iint_{\tilde{D}} f(r,\theta) \cdot r\odif{r,\theta}
+\]
+\end{document}

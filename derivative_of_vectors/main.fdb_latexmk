@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1785612371.36769 "c:/自分用/GitHub/latex/derivative_of_vectors/main.tex" "main.pdf" "main" 1785612380.87331 0
+["lualatex"] 1796042438.87088 "c:/自分用/GitHub/latex/derivative_of_vectors/main.tex" "main.pdf" "main" 1796042449.25599 0
   "C:/Users/Msgames79/.texlive2026/texmf-var/luatex-cache/generic/fonts/otl/haranoajigothic-medium.luc" 1779922615 1943004 4a3738130a7751bdeb1fd1375dc681c9 ""
   "C:/Users/Msgames79/.texlive2026/texmf-var/luatex-cache/generic/fonts/otl/haranoajimincho-regular.luc" 1779922064 2011325 6935f914ac23f45377062eb3b1492058 ""
   "C:/Users/Msgames79/.texlive2026/texmf-var/luatex-cache/generic/fonts/otl/lmmono9-regular.luc" 1779922065 81867 75da348c879e190bf6ef50371c46b43b ""
@@ -98,7 +98,6 @@
   "c:/texlive/2026/texmf-dist/tex/latex/everyhook/everyhook.sty" 1779901926 5531 6783cc7ca14ebcec881a109a07e02d11 ""
   "c:/texlive/2026/texmf-dist/tex/latex/filehook/filehook-2020.sty" 1779902195 9005 c47d9138e4a690658bcefab0dd0af8d7 ""
   "c:/texlive/2026/texmf-dist/tex/latex/filehook/filehook.sty" 1779902195 1210 95c2d0abf75beadf7e7547b73b345c24 ""
-  "c:/texlive/2026/texmf-dist/tex/latex/fixdif/fixdif.sty" 1779902249 4501 ca2138ca9b2f406bc214ed56abe9fd29 ""
   "c:/texlive/2026/texmf-dist/tex/latex/fontsetup/fontsetup.sty" 1779902403 10357 0ff94ad9062808748b2629645b3c28b2 ""
   "c:/texlive/2026/texmf-dist/tex/latex/fontsetup/fspdefault.tex" 1779902403 25997 af3e7a16b7a31cf7ee2e11190debd5c7 ""
   "c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty" 1779902408 153606 8c5fb6ea1ec6ccd2c7362602c0d29f5b ""
@@ -210,9 +209,9 @@
   "c:/texlive/2026/texmf-dist/tex/luatex/luatexja/patches/lltjp-unicode-math.sty" 1779904806 2374 b8fe765244278a146468e7902f23e491 ""
   "c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1779908783 5551544 b75f7097437670a2bccf5d134f7c5430 ""
   "c:/texlive/2026/texmf-var/web2c/luahbtex/lualatex.fmt" 1779908948 5675629 0780c0831db14510e94b449b9fa9b50b ""
-  "c:/自分用/GitHub/latex/derivative_of_vectors/main.tex" 1785612370 10833 0074b1429bcc89370bd75aafcfd00c11 ""
-  "main.aux" 1785612379 691 049fca515d1c7d874602cc1174a06698 "lualatex"
-  "main.tex" 1785612370 10833 0074b1429bcc89370bd75aafcfd00c11 ""
+  "c:/自分用/GitHub/latex/derivative_of_vectors/main.tex" 1796042437 10826 a281506bd2ddabf4341812149a568edb ""
+  "main.aux" 1796042448 691 049fca515d1c7d874602cc1174a06698 "lualatex"
+  "main.tex" 1796042437 10826 a281506bd2ddabf4341812149a568edb ""
   (generated)
   "main.aux"
   "main.log"
